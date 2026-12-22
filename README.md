@@ -2,15 +2,15 @@
 
 This repository is the public home of [VCP Desk](#what-vcp-desk-is): the releases of the VCP Desk agent, their changelog, and the public website with the documentation. The source code of the app is in a private repository.
 
-> The first agent release and the website are not published yet. This page says where each one will be.
+> The website is not published yet.
 
 ## What you find here
 
-| What           | Where                        | State                         |
-| -------------- | ---------------------------- | ----------------------------- |
-| Agent releases | [Releases](../../releases)   | No release yet                |
-| Changelog      | [CHANGELOG.md](CHANGELOG.md) | Starts with the first release |
-| Documentation  | The VCP Desk website         | Not published yet             |
+| What           | Where                               | State             |
+| -------------- | ----------------------------------- | ----------------- |
+| Agent releases | [Releases](../../releases/latest)   | Published         |
+| Changelog      | [CHANGELOG.md](CHANGELOG.md)        | Published         |
+| Documentation  | The VCP Desk website                | Not published yet |
 
 ## What VCP Desk is
 
@@ -33,7 +33,7 @@ It needs:
 - The [Claude Code CLI](https://docs.claude.com/en/docs/claude-code/setup), logged in.
 - A VCP Desk account, with an engine token from its **Settings** page.
 
-Each release will have one file for each system and a `SHA256SUMS` file. Compare the checksum of your download with that file before you run the agent.
+Each release has one file for each system, a `SHA256SUMS` file, and its signature. Compare the checksum of your download with `SHA256SUMS` before you run the agent. To get a newer release, run `./vcp-desk-agent upgrade` in the folder of the agent. It checks the signature before it installs the release.
 
 ## Get help
 
